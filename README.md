@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-15 · 26 次提交 · **千界花园 H2 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-benchmark/commits/main) · **千界花园 H2 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把「仿真默认参数 ≠ 你的器件」做成公共品：一套公开的**实测分布数据格式 + 对齐协议 + 参考实现**，任何团队用自己的器件分布替换 aihwkit/MemTorch 默认值后重跑基准，得到可比较的结论。
 
@@ -56,7 +56,7 @@ python3 -m compileall -q .
 
 | 项目 | 关系 |
 |---|---|
-| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | 实测分布来源 |
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 验收检查 |
+| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | 实测分布来源 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 验收检查 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
